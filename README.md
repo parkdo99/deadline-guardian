@@ -103,6 +103,7 @@ partner 도구: `deadline_scout`만 `deadline_desk`(`https://deadline-desk-agent
 - **사이트: https://parkdo99.github.io/deadline-guardian/**
 - **저장소: https://github.com/parkdo99/deadline-guardian** (Public, `main` 브랜치 루트 배포)
 - 공개 확인(2026-12-15): `/`·`index.html`·`agent-manifest.json`·`agent-mcp.json`·`deadline_keeper.network.json`·`.well-known/nsdeploy.json`·`.well-known/nsdeploy-agent.json`·`data/contests.json`·`runtime/index.js`·`runtime/generated/agent-runner.bundle.js`·`bridge/action-bridge.html` 모두 **200**, JSON은 `application/json`, `access-control-allow-origin: *` (GitHub Pages가 직접 붙여 줌).
+- peer 배포 확인(2026-12-15 16:12 KST, 커밋 `11258f8`): 공개 `agent-manifest.json`에 `allowed_peers: ["https://deadline-desk-agent.pages.dev"]`·`peer_policy.mode: closed`, `deadline_keeper.network.json`에 `link_labels`와 front 에이전트 `tools`의 partner URL이 실려 있음. `check_partner.mjs https://parkdo99.github.io/deadline-guardian/deadline_keeper` → **OK(다른 사이트가 부를 수 있음)**, `check_partner.mjs https://deadline-desk-agent.pages.dev/deadline_desk --origin https://parkdo99.github.io` → **OK(partner 호출 가능)**.
 
 다시 올릴 때:
 

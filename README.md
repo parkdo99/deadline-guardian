@@ -94,11 +94,17 @@ node site/tests/render-check.mjs
 - 캠코·TIPA는 마감 시각이 공고문(첨부 hwpx·보도자료의 “3주간”)에서 계산된 값이라 `deadline_note`에 그 근거를 적었습니다.
 - 원화·달러 금액과 날짜는 사이트가 계산하되, 마감은 KST로 표기합니다.
 
-## 6. GitHub Pages에 올리기
+## 6. 공개 URL (GitHub Pages)
 
-1. 이 `site/` 폴더를 공개 저장소 루트로 push (또는 `docs/`로).
+- **사이트: https://parkdo99.github.io/deadline-guardian/**
+- **저장소: https://github.com/parkdo99/deadline-guardian** (Public, `main` 브랜치 루트 배포)
+- 공개 확인(2026-12-15): `/`·`index.html`·`agent-manifest.json`·`agent-mcp.json`·`deadline_keeper.network.json`·`.well-known/nsdeploy.json`·`.well-known/nsdeploy-agent.json`·`data/contests.json`·`runtime/index.js`·`runtime/generated/agent-runner.bundle.js`·`bridge/action-bridge.html` 모두 **200**, JSON은 `application/json`, `access-control-allow-origin: *` (GitHub Pages가 직접 붙여 줌).
+
+다시 올릴 때:
+
+1. `site/` 폴더 내용을 저장소 루트로 push (`tests/`는 제외). 루트의 빈 **`.nojekyll`** 파일이 있어야 Jekyll이 `.well-known/`과 `_`로 시작하는 파일을 건너뛰지 않습니다.
 2. 저장소 **Settings → Pages → Source: Deploy from a branch → Branch: `main`, Folder: `/ (root)`** 저장.
-3. `https://<계정>.github.io/<저장소>/` 가 열리고, 같은 경로에서 `agent-manifest.json`·`deadline_keeper.network.json`·`runtime/`·`.well-known/` 이 함께 공개됩니다.
+3. 1~2분 뒤 `https://parkdo99.github.io/deadline-guardian/` 반영. 수정 후에는 커밋할 때마다 자동 재배포됩니다(약 30초~1분).
 
 정적 호스팅이면 어디든 됩니다(Netlify·Cloudflare Pages 등). 서버 코드는 없습니다.
 

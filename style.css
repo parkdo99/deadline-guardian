@@ -1,0 +1,194 @@
+/* Deadline Keeper 마감 지킴이 — 사이트 스타일.
+   마지막 부분은 agentify-website 스킬의 assistant.css를 이 팔레트에 맞춰 붙인 것입니다. */
+
+:root {
+  --ink: #16202b;
+  --ink-soft: #51606f;
+  --line: #d8d2c4;
+  --bg: #fbf8f2;
+  --panel: #ffffff;
+  --accent: #7a2d1c;
+  --accent-soft: #f3e3dc;
+  --warn: #a4511a;
+  --danger: #a1211b;
+  --ok: #1f6b45;
+  --radius: 14px;
+  --shadow: 0 1px 2px rgba(22, 32, 43, 0.06), 0 8px 24px rgba(22, 32, 43, 0.06);
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 16px/1.6 "Pretendard", system-ui, -apple-system, "Segoe UI", "Noto Sans KR", sans-serif;
+}
+
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+
+.site-header {
+  background: linear-gradient(180deg, #fffdf8, var(--bg));
+  border-bottom: 1px solid var(--line);
+  padding: 20px 0;
+}
+.site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.brand { display: flex; align-items: center; gap: 12px; }
+.brand-mark { font-size: 28px; }
+.brand-title { margin: 0; font-weight: 800; font-size: 1.15rem; letter-spacing: -0.01em; }
+.brand-sub { margin: 2px 0 0; color: var(--ink-soft); font-size: 0.9rem; }
+.today { margin: 0; color: var(--ink-soft); font-variant-numeric: tabular-nums; font-size: 0.92rem; }
+
+.summary { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 26px 0 10px; }
+.stat { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; box-shadow: var(--shadow); }
+.stat-label { margin: 0; color: var(--ink-soft); font-size: 0.86rem; font-weight: 600; }
+.stat-value { margin: 6px 0 2px; font-size: 1.7rem; font-weight: 800; font-variant-numeric: tabular-nums; letter-spacing: -0.02em; }
+.stat-hint { margin: 0; color: var(--ink-soft); font-size: 0.8rem; }
+
+.data-note { margin: 10px 0 18px; color: var(--ink-soft); font-size: 0.84rem; }
+.data-note.error { color: var(--danger); font-weight: 600; }
+
+.controls { display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap; margin-bottom: 16px; }
+.control-group { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.chip {
+  border: 1px solid var(--line); background: var(--panel); color: var(--ink);
+  border-radius: 999px; padding: 10px 16px; min-height: 44px; font: inherit; font-weight: 600;
+  cursor: pointer;
+}
+.chip.is-active { background: var(--accent); border-color: var(--accent); color: #fff; }
+.field { display: flex; flex-direction: column; gap: 4px; font-size: 0.82rem; color: var(--ink-soft); }
+.field-label { font-weight: 600; }
+.field select, .field input {
+  font: inherit; color: var(--ink); background: var(--panel);
+  border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; min-height: 44px; min-width: 190px;
+}
+button.ghost {
+  border: 1px solid var(--line); background: var(--panel); color: var(--ink);
+  border-radius: 10px; padding: 10px 14px; min-height: 44px; font: inherit; font-weight: 600; cursor: pointer;
+}
+button.ghost:hover { border-color: var(--accent); color: var(--accent); }
+
+.layout { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: 22px; align-items: start; }
+.section-title { font-size: 1.02rem; margin: 6px 0 12px; letter-spacing: -0.01em; }
+.section-hint { color: var(--ink-soft); font-weight: 500; font-size: 0.82rem; }
+
+.cards { display: grid; gap: 12px; }
+.card {
+  background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 16px 18px; box-shadow: var(--shadow);
+}
+.card.is-selected { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-soft); }
+.card.is-past { opacity: 0.62; }
+.card-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+.card-head h3 { margin: 0; font-size: 1.02rem; line-height: 1.35; }
+.card-meta { margin: 6px 0 0; color: var(--ink-soft); font-size: 0.86rem; font-variant-numeric: tabular-nums; }
+.card-prize { margin: 6px 0 0; font-size: 0.9rem; font-weight: 600; }
+.card-foot { display: flex; gap: 10px; align-items: center; margin-top: 10px; flex-wrap: wrap; font-size: 0.8rem; color: var(--ink-soft); }
+.card-actions { display: flex; gap: 12px; align-items: center; margin-top: 12px; }
+.card-actions .ghost { padding: 8px 12px; min-height: 44px; }
+.link { color: var(--accent); font-weight: 600; text-decoration: none; border-bottom: 1px solid transparent; }
+.link:hover, .link:focus-visible { border-bottom-color: var(--accent); }
+
+.badge { border-radius: 999px; padding: 4px 10px; font-size: 0.78rem; font-weight: 800; white-space: nowrap; }
+.badge-open { background: #eef2f7; color: #29425f; }
+.badge-soon { background: #fdf0e2; color: var(--warn); }
+.badge-today { background: #fbe6e2; color: var(--danger); }
+.badge-past { background: #ececec; color: #6b6b6b; }
+.badge-unknown { background: #f2f2f2; color: #6b6b6b; }
+
+.confidence { font-size: 0.76rem; font-weight: 700; border-radius: 999px; padding: 3px 9px; }
+.confidence.verified { background: #e6f2ea; color: var(--ok); }
+.confidence.partial { background: #fdf0e2; color: var(--warn); }
+
+.detail { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; box-shadow: var(--shadow); }
+.detail h3 { margin: 0 0 6px; font-size: 1rem; }
+.detail h4 { margin: 18px 0 8px; font-size: 0.9rem; color: var(--ink-soft); }
+.detail-deadline { margin: 0; font-size: 0.86rem; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
+.detail .notes { margin: 10px 0 0; padding-left: 18px; font-size: 0.86rem; color: var(--warn); }
+.checklist { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.checklist label { display: flex; gap: 10px; align-items: flex-start; padding: 8px 6px; border-radius: 8px; min-height: 44px; font-size: 0.9rem; }
+.checklist label:hover { background: #faf8f3; }
+.checklist input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); }
+.schedule { margin: 0; padding-left: 18px; font-size: 0.86rem; color: var(--ink); display: grid; gap: 4px; }
+.sources { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; font-size: 0.82rem; }
+.sources li { border-left: 3px solid var(--accent-soft); padding-left: 10px; color: var(--ink-soft); }
+.sources q { color: var(--ink); quotes: "“" "”"; }
+.empty { color: var(--ink-soft); font-size: 0.88rem; margin: 0; }
+
+.timeline-section { margin: 28px 0; }
+.timeline { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 8px; }
+.timeline .day { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 10px 8px; min-height: 108px; }
+.timeline .day-label { display: block; font-size: 0.78rem; color: var(--ink-soft); font-weight: 700; }
+.timeline .day-date { display: block; font-size: 0.92rem; font-weight: 800; font-variant-numeric: tabular-nums; }
+.timeline .day-marks { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 4px; }
+.timeline .day-marks li { font-size: 0.72rem; line-height: 1.35; background: var(--accent-soft); color: var(--accent); border-radius: 6px; padding: 3px 6px; overflow-wrap: anywhere; }
+
+.site-footer { border-top: 1px solid var(--line); margin-top: 30px; padding: 22px 0 34px; color: var(--ink-soft); font-size: 0.84rem; }
+.site-footer p { margin: 4px 0; }
+.footer-small { font-size: 0.78rem; }
+
+@media (max-width: 900px) {
+  .layout { grid-template-columns: 1fr; }
+  .summary { grid-template-columns: 1fr; }
+  .timeline { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 420px) {
+  .wrap { padding: 0 14px; }
+  .field select, .field input { min-width: 0; width: 100%; }
+  .control-group { width: 100%; }
+}
+
+/* ── 어시스턴트 (agentify-website 스킬 templates/assistant.css) ─────────────── */
+.assistant { margin-top: 48px; }
+#agent-app {
+  --ns-font: "Pretendard", system-ui, sans-serif;
+  --ns-bg: #ffffff;
+  --ns-fg: #16202b;
+  --ns-primary: #7a2d1c;
+  --ns-accent: #7a2d1c;
+  --ns-border: #d8d2c4;
+  --ns-panelbg: #ffffff;
+  --ns-msgbg: #f7f3ea;
+  --ns-muted: #51606f;
+}
+.assistant-panels { display: grid; grid-template-columns: minmax(0, 1fr) 240px; gap: 16px; margin-top: 16px; }
+#agent-app.ns-composed-app [data-ns-slot="chat"] { height: 720px; }
+#agent-app .ns-chat { background: var(--ns-bg); }
+#agent-app input[type="checkbox"],
+#agent-app input[type="radio"] { width: auto; }
+#agent-app .ns-header { flex-wrap: wrap; }
+#agent-app .ns-settings-body label { margin: 4px 0; font-weight: 400; }
+#agent-app .ns-w-label { font-family: inherit; }
+#agent-app .ns-widget label { margin: 0; }
+#agent-app .ns-w-radio label,
+#agent-app .ns-w-multi label,
+#agent-app .ns-w-toggle { font-weight: 400; }
+#agent-app .ns-w-toggle { font-size: 13px; }
+#agent-app button { margin: 0; }
+#agent-app .ns-w-choice { color: var(--ns-fg); }
+#agent-app .ns-devtoggle:not(.on):hover,
+#agent-app .ns-modal-close:hover { background: transparent; }
+#agent-app .ns-w-choice:disabled:hover { background: #fafbfc; }
+#agent-app .ns-consent { background: #fffbeb; }
+#agent-app .ns-msgs:has(.ns-consent-actions) > .ns-turn-status { display: none; }
+#agent-app .ns-msg { overflow-wrap: break-word; }
+#agent-app .ns-consent-actions { flex-wrap: wrap; }
+#agent-app .ns-consent-actions button { white-space: nowrap; }
+
+body > dialog h2 { margin: 0 0 12px; font: 700 1.25em system-ui, sans-serif; }
+body > dialog button { margin-right: 8px; }
+.assistant-review { max-width: 640px; width: 85%; max-height: 85vh; overflow: auto; border: 1px solid #888; border-radius: 12px; padding: 24px; font: 16px system-ui, sans-serif; }
+.assistant-review dl { display: grid; grid-template-columns: fit-content(40%) 1fr; gap: 4px 16px; margin: 12px 0; }
+.assistant-review dt { font-weight: 600; }
+.assistant-review dd { margin: 0; overflow-wrap: anywhere; }
+.assistant-review details { margin: 12px 0; }
+.assistant-review pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+.assistant-review .assistant-decline { background: transparent; color: inherit; border: 1px solid currentColor; }
+
+@media (max-width: 760px) {
+  .assistant-panels { grid-template-columns: 1fr; }
+  .assistant-review dl { grid-template-columns: 1fr; gap: 0; }
+  .assistant-review dd { margin-bottom: 8px; }
+}

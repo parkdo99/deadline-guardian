@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "deadline_keeper",
+      "front_man": "deadline_scout",
+      "aliases": [
+        "deadline_keeper",
+        "deadline_scout"
+      ],
+      "url": "deadline_keeper"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

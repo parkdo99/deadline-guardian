@@ -1,0 +1,1531 @@
+{
+  "version": "0.2.0",
+  "updated_at": "2026-12-15",
+  "timezone": "Asia/Seoul",
+  "note": "2026-12-15에 공식 페이지에서 직접 확인한 공고만 담았습니다(20건). 모든 항목에 source_url과 source_quote가 있고, 인용문을 그대로 옮기지 못한 항목은 confidence를 partial로 표시합니다. partial 항목은 자격 판정에서 '확인필요'로 처리됩니다.",
+  "contests": [
+    {
+      "id": "qnx-global-2026",
+      "title": "QNX Global Hackathon",
+      "organizer": "BlackBerry (QNX) · Devpost 관리",
+      "mode": "online",
+      "deadline": "2026-12-16T04:00:00+09:00",
+      "deadline_note": "제출 마감 2026-12-15 14:00 ET = 2026-12-16(수) 04:00 KST · 심사 2027-01-15~29 · 발표 2027-02-04경",
+      "prize": "총 $50,000 현금 (대상 $10,000 · 카테고리별 Best $4,000×5 · Runner-up $2,000×5 · 보너스 2종 $3,500)",
+      "prize_note": "커뮤니티 투표는 블로그·스웨그 부문. QNX 8.0(QNX Everywhere)에서 돌아가거나 QNX를 타깃으로 하는 소프트웨어여야 함",
+      "url": "https://qnx.devpost.com/",
+      "confidence": "verified",
+      "team": "solo_or_team",
+      "eligibility": {
+        "min_age": 18,
+        "residence_allow": [
+          "*"
+        ],
+        "residence_deny": [
+          "Brazil",
+          "Russia",
+          "Crimea",
+          "Cuba",
+          "Iran",
+          "North Korea"
+        ],
+        "accounts": [
+          "devpost",
+          "myqnx"
+        ],
+        "notes": [
+          "myQNX 계정과 QNX Everywhere 비상업 라이선스 필요(QNX SDP 8.0 약 11GB)",
+          "심사 1단계는 주제·필수 API 적합성 통과/탈락, 2단계는 4개 항목 동일 비중"
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "min_age",
+          "quote": "Individuals who are at least 18 years or older at the time of entry (“Eligible Individuals”);",
+          "source_url": "https://qnx.devpost.com/rules",
+          "verbatim": true
+        },
+        {
+          "claim": "residence",
+          "quote": "Individuals who are residents of, or Organizations domiciled in, a country, state, province or territory where the laws of the United States or local law prohibits participating or receiving a prize in the Hackathon (including, but not limited to, Brazil, Russia, Crimea, Cuba, Iran, and North Korea and any other country which is comprehensively sanctioned by the U.S. Treasury’s Office of Foreign Assets Control)",
+          "source_url": "https://qnx.devpost.com/rules",
+          "verbatim": true
+        },
+        {
+          "claim": "team",
+          "quote": "Teams of Eligible Individuals (“Teams”);",
+          "source_url": "https://qnx.devpost.com/rules",
+          "verbatim": true
+        },
+        {
+          "claim": "deadline",
+          "quote": "Registration and Submission Period: November 2, 2026 (11:00 am Eastern Time) – December 15, 2026 (2:00 pm Eastern Time)",
+          "source_url": "https://qnx.devpost.com/rules",
+          "verbatim": true
+        },
+        {
+          "claim": "prize",
+          "quote": "Compete for $50,000 in prizes.",
+          "source_url": "https://qnx.devpost.com/",
+          "verbatim": true
+        }
+      ],
+      "submission": [
+        "공개 저장소 URL (오픈소스 라이선스 파일 포함)",
+        "QNX 8.0에서 실제 빌드·구동됨을 증명하는 자료",
+        "기능 설명 텍스트",
+        "3분 미만 데모 영상 (YouTube 공개)",
+        "빌드·실행법 (QNX 버전·타깃·툴체인)",
+        "카테고리 1개 선택"
+      ],
+      "lead_days": [
+        {
+          "days": 1,
+          "task": "저장소·영상·라이선스 파일 최종 점검 후 Devpost 제출"
+        },
+        {
+          "days": 0,
+          "task": "제출 마감 04:00 KST 전 완료 확인"
+        }
+      ],
+      "source_url": "https://qnx.devpost.com/rules",
+      "checked_at": "2026-12-15"
+    },
+    {
+      "id": "jeju-ai-music-2026",
+      "title": "제1회 제주어 AI 음악 경진대회",
+      "organizer": "월드 AI 사운드 마스터즈 아카데미 (WASMA)",
+      "mode": "online",
+      "deadline": "2026-12-21T00:00:00+09:00",
+      "deadline_note": "접수 마감 2026-12-20(일) 24:00 KST · 참가비 0원",
+      "prize": "총상금 600만 원",
+      "prize_note": "참가 특전 3종·인증서 발급, 1인 최대 2곡",
+      "url": "https://aimusicstudio.store/contest.html",
+      "confidence": "partial",
+      "team": "solo_or_team",
+      "eligibility": {
+        "min_age": null,
+        "residence_allow": [
+          "KR"
+        ],
+        "residence_deny": [],
+        "accounts": [],
+        "notes": [
+          "제주 신화·설화를 제주어 가사로 만든 AI 창작곡(AI 보컬 필수, 연주곡 불가)",
+          "직접 부른 곡·연주곡·딥보이스 복제·표절 곡은 출품 불가"
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "deadline",
+          "quote": "총상금 600만 원 참가비 0원 마감 12. 20.(일) 24:00",
+          "source_url": "https://aimusicstudio.store/contest.html",
+          "verbatim": true
+        },
+        {
+          "claim": "limit",
+          "quote": "1인 최대 2곡까지 출품할 수 있습니다.",
+          "source_url": "https://aimusicstudio.store/contest.html",
+          "verbatim": true
+        },
+        {
+          "claim": "requirement",
+          "quote": "길이 3분 00초 ~ 5분 00초 (실제 재생 시간)",
+          "source_url": "https://aimusicstudio.store/contest.html",
+          "verbatim": true
+        }
+      ],
+      "submission": [
+        "MP3 또는 WAV 음원 1곡 (3분 00초~5분 00초)",
+        "이름·이메일·연락처·곡 제목 입력",
+        "유튜브 플레이리스트 게시·개인정보 수집 동의"
+      ],
+      "lead_days": [
+        {
+          "days": 4,
+          "task": "제주어 가사·소재 확정"
+        },
+        {
+          "days": 2,
+          "task": "음원 생성·길이(3~5분) 확인"
+        },
+        {
+          "days": 1,
+          "task": "접수(음원 업로드)"
+        }
+      ],
+      "source_url": "https://aimusicstudio.store/contest.html",
+      "checked_at": "2026-12-15"
+    },
+    {
+      "id": "langchain-personal-agent-2026",
+      "title": "2026 LangChain Personal Agent Hackathon",
+      "organizer": "LangChain KR · 주관 AIFactory",
+      "mode": "online",
+      "deadline": "2026-12-21T20:00:00+09:00",
+      "deadline_note": "제출 마감 2026-12-21(월) 20:00 KST · 발표 2026-12-24(목)",
+      "prize": "대상·최우수상·우수상 각 1팀 — 상금·크레딧은 확정되는 대로 안내 (공고상 TBD)",
+      "prize_note": "사전설명회 기준 LangChain 크레딧 $2,000 상당 5:3:2 또는 현금 약 100만 원 5:3:2 안내 — 최종 확정 아님",
+      "url": "https://aifactory.space/ko/competitions/9326",
+      "confidence": "partial",
+      "team": "solo_or_team",
+      "eligibility": {
+        "min_age": null,
+        "residence_allow": [
+          "KR"
+        ],
+        "residence_deny": [],
+        "accounts": [
+          "aifactory",
+          "luma"
+        ],
+        "notes": [
+          "참가 신청은 AIFactory와 Luma 행사 페이지 두 곳 모두에서 완료해야 함",
+          "LangChain Deep Agents로 개인 업무·학습·생활을 돕는 에이전트를 만드는 대회"
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "deadline",
+          "quote": "일시: 2026.12.07(월) 20:00 ~ 12.21(월) 20:00 제출 마감",
+          "source_url": "https://aifactory.space/ko/competitions/9326",
+          "verbatim": true
+        },
+        {
+          "claim": "account",
+          "quote": "참가 신청은 두 곳 모두에서 완료해야 합니다.",
+          "source_url": "https://aifactory.space/ko/competitions/9326",
+          "verbatim": true
+        }
+      ],
+      "submission": [
+        "10쪽 설명서 (작품명·팀명·해결하는 문제·사용 전후)",
+        "3분 이내 영상",
+        "소스 저장소 고정 커밋(또는 ZIP) + README·예제 데이터·실행 방법",
+        "핵심 실행 기록 5건 이상",
+        "Deep Agents 수행 단계·기존 자산·알려진 한계 설명"
+      ],
+      "lead_days": [
+        {
+          "days": 6,
+          "task": "에이전트 핵심 장면 동작 확인"
+        },
+        {
+          "days": 3,
+          "task": "3분 영상 촬영"
+        },
+        {
+          "days": 1,
+          "task": "설명서·실행 기록 5건 점검 후 제출"
+        }
+      ],
+      "source_url": "https://aifactory.space/ko/competitions/9326",
+      "checked_at": "2026-12-15"
+    },
+    {
+      "id": "dark-factory-2026",
+      "title": "Dark Factory Hackathon (Starfield Labs × BAND)",
+      "organizer": "Starfield Labs · BAND",
+      "mode": "online",
+      "deadline": "2026-12-22T02:00:00+09:00",
+      "deadline_note": "제출 마감 2026-12-21 18:00 GMT+1 = 2026-12-22(화) 02:00 KST",
+      "prize": "총 $3,500 (BAND 트랙 top 3 $1,500 · Starfield 트랙 top 3 $2,000)",
+      "prize_note": "참가자 전원 참가증",
+      "url": "https://starfieldlabs.ai/ai-hackathons/dark-factory-hackathon",
+      "confidence": "partial",
+      "team": "solo_or_team",
+      "eligibility": {
+        "min_age": null,
+        "residence_allow": [
+          "*"
+        ],
+        "residence_deny": [],
+        "accounts": [
+          "github",
+          "band"
+        ],
+        "notes": [
+          "BAND에서 최소 3개 코딩 에이전트가 스스로 계획·구현·검증하는 멀티에이전트 시스템",
+          "오픈웨이트 모델 중심(API 또는 로컬), 팀 1~6인, 무료"
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "team",
+          "quote": "Teams of 1-6, fully online, free to join.",
+          "source_url": "https://starfieldlabs.ai/ai-hackathons/dark-factory-hackathon",
+          "verbatim": true
+        },
+        {
+          "claim": "deadline",
+          "quote": "Registration and submissions close Dec 21, 2026, 18:00 GMT+1",
+          "source_url": "https://starfieldlabs.ai/ai-hackathons/dark-factory-hackathon",
+          "verbatim": true
+        },
+        {
+          "claim": "project",
+          "quote": "Build a multi-agent system where at least three agents plan, hand off and check each other's work through BAND.",
+          "source_url": "https://starfieldlabs.ai/ai-hackathons/dark-factory-hackathon",
+          "verbatim": true
+        }
+      ],
+      "submission": [
+        "GitHub 저장소",
+        "FACTORY.md",
+        "BAND room export",
+        "PDF deck",
+        "5분 이내 데모 영상"
+      ],
+      "lead_days": [
+        {
+          "days": 5,
+          "task": "3개 에이전트 협업 동작 확인"
+        },
+        {
+          "days": 2,
+          "task": "5분 데모 영상과 BAND export"
+        },
+        {
+          "days": 1,
+          "task": "저장소·문서 최종 점검"
+        }
+      ],
+      "source_url": "https://starfieldlabs.ai/ai-hackathons/dark-factory-hackathon",
+      "checked_at": "2026-12-15"
+    },
+    {
+      "id": "codegeist-2026",
+      "title": "Codegeist 2026 (Atlassian)",
+      "organizer": "Atlassian · Devpost 관리",
+      "mode": "online",
+      "deadline": "2026-12-23T05:00:00+09:00",
+      "deadline_note": "제출 마감 2026-12-22 12:00 PT = 2026-12-23(수) 05:00 KST · 발표 2027-02-15경",
+      "prize": "총 $120,000 (카테고리별 1등 $15,000·2등 $8,000·3등 $5,000 + 보너스 4종 각 $1,500)",
+      "prize_note": "보너스: Best Agents · Atlassian MCP · Teamwork Graph · Marketplace 게시 / 상금 구성은 2026-12-14 확인분",
+      "url": "https://codegeist2026.devpost.com/",
+      "confidence": "verified",
+      "team": "solo_or_team",
+      "eligibility": {
+        "min_age": 19,
+        "residence_allow": [
+          "*"
+        ],
+        "residence_deny": [
+          "Brazil",
+          "Quebec",
+          "Russia",
+          "Belarus",
+          "Crimea",
+          "Cuba",
+          "Iran",
+          "North Korea",
+          "Syria",
+          "Sudan",
+          "Myanmar"
+        ],
+        "accounts": [
+          "devpost",
+          "atlassian"
+        ],
+        "notes": [
+          "Atlassian Forge 앱을 만들고 Jira·Confluence·JSM·Bitbucket·Teamwork Graph·Rovo 중 1개 이상 연동",
+          "심사용 설치 링크와 5분 이내 데모 영상 필요"
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "min_age",
+          "quote": "Individuals who are at least the age of majority where they reside as of the time of entry (“Eligible Individuals”);",
+          "source_url": "https://codegeist2026.devpost.com/rules",
+          "verbatim": true
+        },
+        {
+          "claim": "residence",
+          "quote": "Individuals who are residents of, or Organizations domiciled in, a country, state, province or territory where the laws of the United States or local law prohibits participating or receiving a prize in the Hackathon (including, but not limited to, Brazil, Quebec, Russia, Belarus, Crimea, Cuba, Iran, North Korea, Syria, Sudan, Myanmar and any other country designated by the United States Treasury's Office of Foreign Assets Control)",
+          "source_url": "https://codegeist2026.devpost.com/rules",
+          "verbatim": true
+        },
+        {
+          "claim": "team",
+          "quote": "Teams of Eligible Individuals (“Teams”);",
+          "source_url": "https://codegeist2026.devpost.com/rules",
+          "verbatim": true
+        },
+        {
+          "claim": "deadline",
+          "quote": "Registration Period: Tuesday, October 27, 2026 (9:00 am Pacific Time) – Tuesday, December 22, 2026 (12:00 pm Pacific Time)",
+          "source_url": "https://codegeist2026.devpost.com/rules",
+          "verbatim": true
+        },
+        {
+          "claim": "project",
+          "quote": "Entrants must build an app using Atlassian’s Forge platform and integrate with at least one Atlassian product or platform capability (Jira, Confluence, Jira Service Management, Bitbucket, Teamwork Graph, Rovo)",
+          "source_url": "https://codegeist2026.devpost.com/rules",
+          "verbatim": true
+        }
+      ],
+      "submission": [
+        "Forge 앱 (심사위원이 설치할 수 있는 설치 링크)",
+        "카테고리 1개 선택 (소프트웨어·비즈니스·전문 산업 팀)",
+        "5분 이내 데모 영상 (YouTube 공개)",
+        "영문 텍스트 설명"
+      ],
+      "lead_days": [
+        {
+          "days": 7,
+          "task": "Forge 앱 설치 링크 동작 확인"
+        },
+        {
+          "days": 3,
+          "task": "5분 데모 영상 촬영"
+        },
+        {
+          "days": 1,
+          "task": "제출물·영문 설명 점검"
+        }
+      ],
+      "source_url": "https://codegeist2026.devpost.com/rules",
+      "checked_at": "2026-12-15"
+    },
+    {
+      "id": "mss-alzza-champion-2026",
+      "title": "2026 지역 중소기업 숏폼 영상 공모전 「우리 지역 알짜 챔피언」",
+      "organizer": "중소벤처기업부 · 중소기업기술정보진흥원(TIPA) · 한국전파진흥협회(RAPA)",
+      "mode": "online",
+      "deadline": "2026-12-24T12:00:00+09:00",
+      "deadline_note": "접수 마감 2026-12-24(목) 12:00 KST · 서면평가 12월 5주차 · 발표 2027-01 중",
+      "prize": "총 6,000만 원 · 24점 (대상 실사 700만·AI 영상 400만, 최우수 AI 300만, 우수 AI 200만, 장려 AI 100만)",
+      "prize_note": "AI 영상 부문 합계 2,000만 원 / 응모자(팀)당 시상 1작품",
+      "url": "https://www.tipa.or.kr/s040101/view/id/17931",
+      "confidence": "verified",
+      "team": "solo_or_team",
+      "eligibility": {
+        "min_age": null,
+        "residence_allow": [
+          "KR"
+        ],
+        "residence_deny": [],
+        "accounts": [],
+        "notes": [
+          "대한민국 국민 누구나, 개인 또는 3인 이내 팀",
+          "소재 기업의 동의 확인서 필수(기업 외부 응모자)",
+          "AI 영상 부문은 직접 촬영 없이 AI로 생성한 영상"
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "deadline",
+          "quote": "2026. 12. 4. (금) ~ 12. 24. (목) 12:00까지",
+          "source_url": "https://www.tipa.or.kr/s040101/file_down/id/22225/checksum/bdce1a4697780bfd40a26e3a66352452",
+          "verbatim": true
+        },
+        {
+          "claim": "residence",
+          "quote": "대한민국 국민 누구나 (개인 또는 3인 이내 팀)",
+          "source_url": "https://www.tipa.or.kr/s040101/file_down/id/22225/checksum/bdce1a4697780bfd40a26e3a66352452",
+          "verbatim": true
+        },
+        {
+          "claim": "team",
+          "quote": "대한민국 국민 누구나 (개인 또는 3인 이내 팀)",
+          "source_url": "https://www.tipa.or.kr/s040101/file_down/id/22225/checksum/bdce1a4697780bfd40a26e3a66352452",
+          "verbatim": true
+        },
+        {
+          "claim": "ai_policy",
+          "quote": "AI 영상 직접 촬영 없이 AI로 생성해 제작한 영상",
+          "source_url": "https://www.tipa.or.kr/s040101/file_down/id/22225/checksum/bdce1a4697780bfd40a26e3a66352452",
+          "verbatim": false
+        },
+        {
+          "claim": "notice",
+          "quote": "중소벤처기업부와 중소기업기술정보진흥원, 한국전파진흥협회는 우리 지역의 숨은 알짜 중소기업을 숏폼 영상으로 소개하는 '2026 지역 중소기업 숏폼 영상 공모전 「우리 지역 알짜 챔피언」'을 개최합니다.",
+          "source_url": "https://www.tipa.or.kr/s040101/view/id/17931",
+          "verbatim": true
+        }
+      ],
+      "submission": [
+        "공모 신청서 및 기획안 (지정 양식, 2장 이내)",
+        "공모 영상 원본 (1~2분·세로 9:16·1080×1920 이상·mp4/avi/mov)",
+        "소재 기업 동의 확인서 (기업 외부 응모자)",
+        "재직증명서 (소재 기업 임직원 직접 응모 시)"
+      ],
+      "lead_days": [
+        {
+          "days": 7,
+          "task": "소재 기업 섭외·동의서 확보"
+        },
+        {
+          "days": 3,
+          "task": "영상 편집·규격(9:16·2분) 점검"
+        },
+        {
+          "days": 1,
+          "task": "신청서·기획안과 영상 제출"
+        }
+      ],
+      "source_url": "https://www.tipa.or.kr/s040101/view/id/17931",
+      "checked_at": "2026-12-15"
+    },
+    {
+      "id": "heritage-disaster-2027",
+      "title": "2027 국가유산 재난안전 공모전",
+      "organizer": "국가유산청 · 운영 ㈜씽굿",
+      "mode": "online",
+      "deadline": "2026-12-28T18:00:00+09:00",
+      "deadline_note": "접수 2026-11-23 ~ 2026-12-28(월) 18:00 KST · 발표 2027-02-03 · 시상식 2027-02-10",
+      "prize": "총 1,000만 원 · 국가유산청장상 12점 (동영상 최우수 200만·우수 각 100만·장려 각 50만)",
+      "prize_note": "포스터 부문 최우수 170만·우수 각 80만·장려 각 40만, 부문별 적격작 없으면 미시상",
+      "url": "https://www.xn--o39a5rglg9hq5qvyiili2xdbobhzaca.com/summary",
+      "confidence": "verified",
+      "team": "solo_or_team",
+      "eligibility": {
+        "min_age": null,
+        "residence_allow": [
+          "KR"
+        ],
+        "residence_deny": [],
+        "accounts": [],
+        "notes": [
+          "AI를 전적으로 활용해 만든 작품은 출품 불가",
+          "개인 또는 3인 이내 팀, 중복 출품 불가"
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "deadline",
+          "quote": "접수기간 : 2026년 11월 23일(월) ~ 12월 28일(월) 18:00까지",
+          "source_url": "https://www.xn--o39a5rglg9hq5qvyiili2xdbobhzaca.com/notice/1",
+          "verbatim": true
+        },
+        {
+          "claim": "residence",
+          "quote": "대한민국 국민 누구나 개인 또는 팀(3인 이내)으로 참여할 수 있으며",
+          "source_url": "https://www.xn--o39a5rglg9hq5qvyiili2xdbobhzaca.com/notice/1",
+          "verbatim": true
+        },
+        {
+          "claim": "team",
+          "quote": "대한민국 국민 누구나 개인 또는 팀(3인 이내)으로 참여할 수 있으며",
+          "source_url": "https://www.xn--o39a5rglg9hq5qvyiili2xdbobhzaca.com/notice/1",
+          "verbatim": true
+        },
+        {
+          "claim": "ai_policy",
+          "quote": "단, AI를 전적으로 활용하여 만든 작품은 출품불가 하며, 저작권 문제가 없는 순수 창작물만 인정",
+          "source_url": "https://www.xn--o39a5rglg9hq5qvyiili2xdbobhzaca.com/summary",
+          "verbatim": true
+        },
+        {
+          "claim": "prize",
+          "quote": "국가유산청상 총 12점 / 총 상금 1,000만원",
+          "source_url": "https://www.xn--o39a5rglg9hq5qvyiili2xdbobhzaca.com/summary",
+          "verbatim": true
+        }
+      ],
+      "submission": [
+        "동영상(1920×1080 이상·5분 이내, 쇼츠 1분 이내) 또는 포스터(A2·300dpi)",
+        "온라인 접수(중복 접수 불가)",
+        "수상 시 원본 파일(ai 또는 psd)"
+      ],
+      "lead_days": [
+        {
+          "days": 10,
+          "task": "주제(재난안전·첨단기술) 선정과 스토리 구성"
+        },
+        {
+          "days": 4,
+          "task": "영상/포스터 제작·규격 점검"
+        },
+        {
+          "days": 1,
+          "task": "온라인 접수"
+        }
+      ],
+      "source_url": "https://www.xn--o39a5rglg9hq5qvyiili2xdbobhzaca.com/summary",
+      "checked_at": "2026-12-15"
+    },
+    {
+      "id": "kamco-naming-2026",
+      "title": "캠코 '코로나 피해 소상공인 특별채무조정 프로그램' 대국민 명칭 공모전",
+      "organizer": "한국자산관리공사(캠코)",
+      "mode": "online",
+      "deadline": "2026-12-29T23:59:00+09:00",
+      "deadline_note": "2026-12-09(수)부터 3주간 · 정확한 마감 시각은 공고문 확인 필요(2026-12-15 기준 12-29로 계산)",
+      "prize": "최우수상 1명 200만 원 · 우수상 3명 각 20만 원 · 추첨 100명 커피쿠폰",
+      "prize_note": "심사는 2027년 1월 중, 총 4건 수상",
+      "url": "https://www.kamco.or.kr/portal/bbs/view.do?bIdx=29555&mId=0701010000&ptIdx=380",
+      "confidence": "partial",
+      "team": "solo_only",
+      "eligibility": {
+        "min_age": null,
+        "residence_allow": [
+          "KR"
+        ],
+        "residence_deny": [],
+        "accounts": [],
+        "notes": [
+          "국민 누구나 참여, 1인 1작품 기준(공고문 확인 필요)",
+          "캠코 홈페이지·공식 SNS 공고문의 QR코드로 응모"
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "deadline",
+          "quote": "12월 9일(수)부터 3주간 대국민 명칭 공모전을 실시한다고 밝혔다.",
+          "source_url": "https://www.kamco.or.kr/portal/bbs/view.do?bIdx=29554&mId=0701030000&ptIdx=282",
+          "verbatim": true
+        },
+        {
+          "claim": "residence",
+          "quote": "이번 공모전은 국민 누구나 참여할 수 있으며, 캠코 홈페이지와 공식 SNS 채널에 게시된 공고문의 QR코드를 통해 간편하게 응모할 수 있다.",
+          "source_url": "https://www.kamco.or.kr/portal/bbs/view.do?bIdx=29554&mId=0701030000&ptIdx=282",
+          "verbatim": true
+        },
+        {
+          "claim": "prize",
+          "quote": "총 4건의 수상작을 선정해 최우수상(1명)에게는 상금 200만원, 우수상(3명)에게는 각 20만원의 상금을 수여한다.",
+          "source_url": "https://www.kamco.or.kr/portal/bbs/view.do?bIdx=29554&mId=0701030000&ptIdx=282",
+          "verbatim": true
+        }
+      ],
+      "submission": [
+        "프로그램 명칭과 의미 설명 (온라인 응모 폼)",
+        "응모자 인적사항·연락처"
+      ],
+      "lead_days": [
+        {
+          "days": 5,
+          "task": "명칭 후보 3개와 의미 정리"
+        },
+        {
+          "days": 2,
+          "task": "응모 폼 제출"
+        }
+      ],
+      "source_url": "https://www.kamco.or.kr/portal/bbs/view.do?bIdx=29555&mId=0701010000&ptIdx=380",
+      "checked_at": "2026-12-15"
+    },
+    {
+      "id": "fishing-gear-video-2026",
+      "title": "「어구는 돌아오는거야!」 영상·사진 공모전 (영상 부문)",
+      "organizer": "한국수산자원공단 · 운영 ㈜씽굿커뮤니케이션",
+      "mode": "online",
+      "deadline": "2026-12-31T16:00:00+09:00",
+      "deadline_note": "영상 부문 접수 2026-10-06 ~ 2026-12-31(목) 16:00 KST (기간연장) · 사진 부문은 2026-11-05 마감",
+      "prize": "총 1,230만 원 온누리상품권 · 14점 (대상 영상 300만·사진 200만, 금상 영상 150만 등)",
+      "prize_note": "개인별 복수 출품 가능하나 시상은 분야별 상위 1건",
+      "url": "https://www.renet-contest.com/summary",
+      "confidence": "verified",
+      "team": "solo_or_team",
+      "eligibility": {
+        "min_age": null,
+        "residence_allow": [
+          "KR"
+        ],
+        "residence_deny": [],
+        "accounts": [],
+        "notes": [
+          "생성형 AI로 만든 영상·사진은 출품 제한",
+          "영상은 개인 또는 4인 이하 팀(대표자 포함), 공단 재직자 제외"
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "deadline",
+          "quote": "영상 부문 접수 : 2026. 10. 6.(화) ∼ 12. 31.(목) 16시까지 (기간연장)",
+          "source_url": "https://www.renet-contest.com/summary",
+          "verbatim": true
+        },
+        {
+          "claim": "team",
+          "quote": "영상 개인 또는 팀(대표자 포함 4인 이하)",
+          "source_url": "https://www.renet-contest.com/summary",
+          "verbatim": true
+        },
+        {
+          "claim": "residence",
+          "quote": "대한민국 전 국민",
+          "source_url": "https://www.renet-contest.com/summary",
+          "verbatim": true
+        },
+        {
+          "claim": "ai_policy",
+          "quote": "생성형 AI를 활용해 제작된 영상·사진은 출품이 제한됩니다.",
+          "source_url": "https://www.renet-contest.com/summary",
+          "verbatim": true
+        },
+        {
+          "claim": "prize",
+          "quote": "총 14점, 1,230만원 온누리 상품권 지급",
+          "source_url": "https://www.renet-contest.com/summary",
+          "verbatim": true
+        }
+      ],
+      "submission": [
+        "1분 내외 숏폼 창작 영상 (MP4/AVI/MOV·1920×1080 이상·200MB 이하)",
+        "제목·설명 100자 이내",
+        "키워드 태그 5개 이상"
+      ],
+      "lead_days": [
+        {
+          "days": 10,
+          "task": "주제(폐어구·보증금제) 스토리 구성"
+        },
+        {
+          "days": 4,
+          "task": "1분 내외 영상 촬영·편집"
+        },
+        {
+          "days": 1,
+          "task": "접수(설명·태그 포함)"
+        }
+      ],
+      "source_url": "https://www.renet-contest.com/summary",
+      "checked_at": "2026-12-15"
+    },
+    {
+      "id": "scene-shortdrama-2026",
+      "title": "2026 SCENE 숏드라마 공모전",
+      "organizer": "SCENE",
+      "mode": "online",
+      "deadline": "2026-12-31T23:59:00+09:00",
+      "deadline_note": "접수 2026-11-01 ~ 2026-12-31(목) 23:59 KST · 발표 2027-01-15",
+      "prize": "대상 300만 원 · 최우수상 50만 원 · 우수상 30만 원 (+심사 통과작 창작지원금 5만 원)",
+      "prize_note": "참가자 전원 곰이지패스 30일 이용권+50크레딧, 수상자 평생 이용권",
+      "url": "https://scenedramas.com/competition",
+      "confidence": "verified",
+      "team": "solo_or_team",
+      "eligibility": {
+        "min_age": null,
+        "residence_allow": [
+          "KR"
+        ],
+        "residence_deny": [],
+        "accounts": [
+          "scene"
+        ],
+        "notes": [
+          "5화 이상, 회당 본편 1분 20초 이상",
+          "정지 이미지·낭독 중심 작품은 심사 제외, 성인용 작품 출품 불가"
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "deadline",
+          "quote": "2026.11.01 — 12.31",
+          "source_url": "https://scenedramas.com/competition",
+          "verbatim": true
+        },
+        {
+          "claim": "deadline_time",
+          "quote": "접수는 한국시간 기준 마감일 23:59까지입니다.",
+          "source_url": "https://scenedramas.com/competition",
+          "verbatim": true
+        },
+        {
+          "claim": "prize",
+          "quote": "대상 300만 원",
+          "source_url": "https://scenedramas.com/competition",
+          "verbatim": true
+        },
+        {
+          "claim": "format",
+          "quote": "5화 이상 · 회당 본편 1분 20초 이상",
+          "source_url": "https://scenedramas.com/competition",
+          "verbatim": true
+        }
+      ],
+      "submission": [
+        "회원가입 후 작품 등록(작품 정보·표지)",
+        "1화부터 5화 이상 본편 업로드",
+        "공모전 신청(작품 선택 후 접수)"
+      ],
+      "lead_days": [
+        {
+          "days": 10,
+          "task": "5화 구성·촬영·편집 완료"
+        },
+        {
+          "days": 5,
+          "task": "본편 업로드와 작품 등록"
+        },
+        {
+          "days": 1,
+          "task": "공모전 접수 완료"
+        }
+      ],
+      "source_url": "https://scenedramas.com/competition",
+      "checked_at": "2026-12-15"
+    },
+    {
+      "id": "daker-human-in-the-loop",
+      "title": "월간 해커톤: HUMAN IN THE LOOP (DAKER)",
+      "organizer": "DACON (데이콘)",
+      "mode": "online",
+      "deadline": "2027-01-03T20:00:00+09:00",
+      "deadline_note": "참가 신청·1차 기획서 마감 2027-01-03(일) 20:00 KST · 대회 종료 2027-01-28 20:00",
+      "prize": "총 100만 원 (1위 60만·2위 30만·3위 10만 — 2026-12-14 공고 확인분)",
+      "prize_note": "우수 참가자에게 데이콘 채용 전형 참여 기회",
+      "url": "https://daker.ai/public/hackathons/dacon-human-in-the-loop-2026",
+      "confidence": "verified",
+      "team": "solo_only",
+      "eligibility": {
+        "min_age": null,
+        "residence_allow": [
+          "KR"
+        ],
+        "residence_deny": [],
+        "accounts": [
+          "dacon"
+        ],
+        "notes": [
+          "데이커(데이콘) 회원만 참가 — 구글 원클릭 로그인",
+          "1인 팀만 가능, 동일인의 복수 팀 참가 금지"
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "team",
+          "quote": "본 대회는 1인 팀으로만 참가 가능합니다.",
+          "source_url": "https://daker.ai/public/hackathons/dacon-human-in-the-loop-2026",
+          "verbatim": true
+        },
+        {
+          "claim": "deadline",
+          "quote": "참가 신청 기간 12/1 20:00 ~ 1/3 20:00",
+          "source_url": "https://daker.ai/public/hackathons/dacon-human-in-the-loop-2026",
+          "verbatim": true
+        },
+        {
+          "claim": "eligibility",
+          "quote": "데이커라면 누구나",
+          "source_url": "https://daker.ai/public/hackathons/dacon-human-in-the-loop-2026",
+          "verbatim": true
+        },
+        {
+          "claim": "prize",
+          "quote": "상금 1,000,000원",
+          "source_url": "https://daker.ai/public/hackathons/dacon-human-in-the-loop-2026",
+          "verbatim": true
+        }
+      ],
+      "submission": [
+        "1차 기획서 PDF (문제 정의·서비스 및 AI 활용 기획)",
+        "2차 UX/UI 설계서 PDF",
+        "3차 프로토타입 URL 및 설명자료",
+        "4차 발표자료 PDF 및 프로토타입 URL"
+      ],
+      "lead_days": [
+        {
+          "days": 14,
+          "task": "문제 정의·기획서 초안"
+        },
+        {
+          "days": 7,
+          "task": "기획서 PDF 완성"
+        },
+        {
+          "days": 3,
+          "task": "평가표 항목별 점검"
+        },
+        {
+          "days": 1,
+          "task": "제출"
+        }
+      ],
+      "source_url": "https://daker.ai/public/hackathons/dacon-human-in-the-loop-2026",
+      "checked_at": "2026-12-15"
+    },
+    {
+      "id": "hackon-winter-ai",
+      "title": "HACK:ON 겨울 AI 해커톤",
+      "organizer": "HACK:ON (해커온), 공간 후원 디캠프",
+      "mode": "offline",
+      "deadline": "2027-01-04T23:59:00+09:00",
+      "deadline_note": "신청 마감 2027-01-04(월) 23:59 · 대회 2027-01-09(토) 12:30~17:30 디캠프 마포",
+      "prize": "현금 상금 없음 · 상 7부문 13명 (상품·구독권 성격)",
+      "prize_note": "대상1·우수2·인기1·신인3·아이디어2·완성도2·실용2, 물품 구성은 페이지에 미표기",
+      "url": "https://hackon.kr/e/629ff289",
+      "confidence": "partial",
+      "team": "solo_only",
+      "eligibility": {
+        "min_age": null,
+        "residence_allow": [
+          "*"
+        ],
+        "residence_deny": [],
+        "accounts": [
+          "hackon"
+        ],
+        "notes": [
+          "정원 36명, 신청자 중 주최자가 선발",
+          "개인전(팀 없음)"
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "deadline",
+          "quote": "1월 9일(토) 12:30 입장, 17:30 마침. 결과물은 다른 사람이 주소를 열어 직접 써 볼 수 있으면 충분합니다.",
+          "source_url": "https://hackon.kr/e/629ff289",
+          "verbatim": true
+        },
+        {
+          "claim": "team",
+          "quote": "주제 만들고 싶은 서비스 하나를 AI 도구로 하루 만에 MVP로 만들어 배포하는 해커톤입니다.",
+          "source_url": "https://hackon.kr/e/629ff289",
+          "verbatim": true
+        }
+      ],
+      "submission": [
+        "다른 사람이 주소를 열어 써 볼 수 있는 배포 URL",
+        "AI 코딩 도구 계정 1개 (준비물)",
+        "노트북·충전기 (준비물, 현장 주차 불가)"
+      ],
+      "lead_days": [
+        {
+          "days": 7,
+          "task": "만들 앱 1개 미리 정해 두기"
+        },
+        {
+          "days": 3,
+          "task": "정적 배포 경로(GitHub Pages) 리허설"
+        },
+        {
+          "days": 1,
+          "task": "신청 확정 메일 확인"
+        }
+      ],
+      "source_url": "https://hackon.kr/e/629ff289",
+      "checked_at": "2026-12-15"
+    },
+    {
+      "id": "newtake-ai-video-2027",
+      "title": "뉴테이크 AI 영상 공모전 ― NEW TAKE ON AI",
+      "organizer": "뉴테이크(Newtake) · 주관 ㈜스튜디오프리윌루전(AI-Kive)",
+      "mode": "online",
+      "deadline": "2027-01-05T23:59:00+09:00",
+      "deadline_note": "작품 접수 2026-12-07 ~ 2027-01-05(화) 23:59 KST · 발표 2027-01-22 18:00",
+      "prize": "총 5,024만 원 상당 (통합 대상 2,000만 원 상당 = 현금 1,000만 + 크레딧 1,000만)",
+      "prize_note": "현금 2,200만 원 + 크레딧·플랜 2,824만 원 상당, Newtake Pick 16팀",
+      "url": "https://aikive.com/community/announcement/01a20c9c1633742fa08e26a19ec4bfd5",
+      "confidence": "verified",
+      "team": "solo_or_team",
+      "eligibility": {
+        "min_age": 14,
+        "residence_allow": [
+          "KR"
+        ],
+        "residence_deny": [],
+        "accounts": [
+          "aikive",
+          "pass"
+        ],
+        "notes": [
+          "PASS 본인인증 필수, 팀은 대표자 계정으로 접수",
+          "하위 부문별 1편씩 개인·팀당 최대 4편 출품 가능"
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "deadline",
+          "quote": "접수 기간 ㅣ 2026. 12. 7.(월) ~ 2027. 1. 5.(화) 23:59",
+          "source_url": "https://aikive.com/community/announcement/01a20c9c1633742fa08e26a19ec4bfd5",
+          "verbatim": true
+        },
+        {
+          "claim": "min_age",
+          "quote": "만 14세 이상 누구나, 개인 또는 팀으로 참여 가능",
+          "source_url": "https://aikive.com/community/announcement/01a20c9c1633742fa08e26a19ec4bfd5",
+          "verbatim": true
+        },
+        {
+          "claim": "team",
+          "quote": "만 14세 이상 누구나, 개인 또는 팀으로 참여 가능",
+          "source_url": "https://aikive.com/community/announcement/01a20c9c1633742fa08e26a19ec4bfd5",
+          "verbatim": true
+        },
+        {
+          "claim": "account",
+          "quote": "PASS 본인인증 필수 · 팀은 대표자 계정으로 접수",
+          "source_url": "https://aikive.com/community/announcement/01a20c9c1633742fa08e26a19ec4bfd5",
+          "verbatim": true
+        },
+        {
+          "claim": "prize",
+          "quote": "총 5,024만 원 상당",
+          "source_url": "https://aikive.com/community/announcement/01a20c9c1633742fa08e26a19ec4bfd5",
+          "verbatim": true
+        }
+      ],
+      "submission": [
+        "AI 스토리텔링(AI 단편영화·드라마 / AI 숏드라마) 또는 AI 광고(브랜드 필름 / 숏폼 광고)",
+        "MP4 / 2GB 이하 / 1080p(FHD) 이상",
+        "사용한 주요 AI 도구 기재",
+        "PASS 본인인증"
+      ],
+      "lead_days": [
+        {
+          "days": 14,
+          "task": "부문 선택·스토리보드"
+        },
+        {
+          "days": 7,
+          "task": "영상 생성·편집(1080p·2GB 이하)"
+        },
+        {
+          "days": 2,
+          "task": "AI 도구 기재·PASS 인증 확인"
+        },
+        {
+          "days": 1,
+          "task": "작품 접수"
+        }
+      ],
+      "source_url": "https://aikive.com/community/announcement/01a20c9c1633742fa08e26a19ec4bfd5",
+      "checked_at": "2026-12-15"
+    },
+    {
+      "id": "aifactory-co-scientist-t2",
+      "title": "AI Co-Scientist Challenge Korea 2027 트랙2",
+      "organizer": "과기정통부 / NST·KIST / 운영 인공지능팩토리",
+      "mode": "online",
+      "deadline": "2027-01-07T18:00:00+09:00",
+      "deadline_note": "사전제안서 접수 마감 2027-01-07(목) 18:00 · 본선 발표 2027-01-21",
+      "prize": "총 2,000만 원 + 크레딧 $1,000 (대상 500만)",
+      "prize_note": "대상500·최우수2×300·우수2×150·업스테이지 대표상 크레딧 $1,000",
+      "url": "https://aifactory.space/ko/competitions/9333",
+      "confidence": "partial",
+      "team": "team",
+      "eligibility": {
+        "min_age": null,
+        "residence_allow": [
+          "KR"
+        ],
+        "residence_deny": [],
+        "accounts": [
+          "aifactory"
+        ],
+        "notes": [
+          "도메인 연구자 + AI 전문가 팀 구성이 원칙",
+          "자격 증빙 서류(졸업·재학증명, 논문, 연구과제 확인서 등) 필요"
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "team",
+          "quote": "도메인 연구자 + AI 전문가 팀 구성이 원칙이며, 개인 참여는 도메인 연구자가 본인이 AI 전문성을 갖춘 경우만 가능",
+          "source_url": "https://aifactory.space/ko/competitions/9333",
+          "verbatim": false
+        }
+      ],
+      "submission": [
+        "사전제안서 PDF 또는 문서",
+        "자격 증빙 서류",
+        "(본선) AI Agent + 기술보고서 + Docker 이미지"
+      ],
+      "lead_days": [
+        {
+          "days": 10,
+          "task": "제안서 초안"
+        },
+        {
+          "days": 5,
+          "task": "증빙 서류 확보"
+        },
+        {
+          "days": 2,
+          "task": "제안서 최종 검토"
+        }
+      ],
+      "source_url": "https://aifactory.space/ko/competitions/9333",
+      "checked_at": "2026-12-15"
+    },
+    {
+      "id": "flower-cm-song-2027",
+      "title": "제1회 착한전국꽃배달 AI CM송 SNS 홍보 공모전",
+      "organizer": "착한전국꽃배달 · 운영 오코콘",
+      "mode": "online",
+      "deadline": "2027-01-10T23:59:00+09:00",
+      "deadline_note": "접수 2026-12-10 08:00 ~ 2027-01-10(일) 23:59 KST · 발표 2027-01-20",
+      "prize": "총 100만 원 · 23명 시상 (대상 50만·최우수 20만·우수 10만·SNS 추첨 20명 각 1만)",
+      "prize_note": "1인(팀)당 다작 가능, 중복 수상 불가 · 수상 발표일부터 6개월 전체공개 유지",
+      "url": "https://con.okko.kr/campaign.php?code=flower",
+      "confidence": "verified",
+      "team": "solo_or_team",
+      "eligibility": {
+        "min_age": null,
+        "residence_allow": [
+          "KR"
+        ],
+        "residence_deny": [],
+        "accounts": [],
+        "notes": [
+          "SNS(유튜브 쇼츠·인스타 릴스·네이버 클립·스레드·틱톡 등)에 전체공개로 올린 게시물 URL만 접수",
+          "필수 가사: 브랜드명(착한전국꽃배달), 38,000원, 1688-8934"
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "deadline",
+          "quote": "접수 마감일시 2027-01-10 23:59",
+          "source_url": "https://con.okko.kr/campaign.php?code=flower",
+          "verbatim": true
+        },
+        {
+          "claim": "prize",
+          "quote": "시상 및 혜택 총 상금 100만 원 (대상 50만 원 등 총 23명 시상)",
+          "source_url": "https://con.okko.kr/campaign.php?code=flower",
+          "verbatim": true
+        },
+        {
+          "claim": "format",
+          "quote": "AI로 제작한 20~60초 분량의 CM송 숏폼 영상(MP4)",
+          "source_url": "https://con.okko.kr/campaign.php?code=flower",
+          "verbatim": true
+        },
+        {
+          "claim": "rule",
+          "quote": "1인(팀)당 다작 출품이 가능하나 중복 수상은 불가",
+          "source_url": "https://con.okko.kr/campaign.php?code=flower",
+          "verbatim": true
+        }
+      ],
+      "submission": [
+        "SNS 전체공개 업로드 게시물 URL",
+        "20~60초 CM송 숏폼 영상(MP4)",
+        "참가자 이름(닉네임)·연락처"
+      ],
+      "lead_days": [
+        {
+          "days": 10,
+          "task": "CM송·가사(필수 문구) 제작"
+        },
+        {
+          "days": 5,
+          "task": "숏폼 영상 편집(20~60초)"
+        },
+        {
+          "days": 2,
+          "task": "SNS 업로드 후 오코콘 접수"
+        }
+      ],
+      "source_url": "https://con.okko.kr/campaign.php?code=flower",
+      "checked_at": "2026-12-15"
+    },
+    {
+      "id": "open-agentic-web",
+      "title": "Open Agentic Web Challenge",
+      "organizer": "Cognizant (Devpost)",
+      "mode": "online",
+      "deadline": "2027-01-12T01:00:00+09:00",
+      "deadline_note": "2027-01-11 08:00 PT = 2027-01-12(화) 01:00 KST",
+      "prize": "현금 $10,000 (1위 $5,000) + Mozilla Otari 크레딧 최대 $1,500",
+      "prize_note": "현금 1위 $5,000 / 2위 $3,000 / 3위 $2,000, 크레딧 합계 $3,000",
+      "url": "https://cognizant-agenticweb.devpost.com/",
+      "confidence": "verified",
+      "team": "solo_or_team",
+      "eligibility": {
+        "min_age": 19,
+        "residence_allow": [
+          "*"
+        ],
+        "residence_deny": [
+          "Brazil",
+          "Quebec",
+          "Russia",
+          "Crimea",
+          "Cuba",
+          "Iran",
+          "North Korea"
+        ],
+        "accounts": [
+          "devpost"
+        ],
+        "notes": []
+      },
+      "evidence": [
+        {
+          "claim": "min_age",
+          "quote": "Individuals who are at least the age of majority where they reside as of the time of entry (“Eligible Individuals”);",
+          "source_url": "https://cognizant-agenticweb.devpost.com/rules",
+          "verbatim": true
+        },
+        {
+          "claim": "residence",
+          "quote": "Individuals who are residents of, or Organizations domiciled in, a country, state, province or territory where the laws of the United States or local law prohibits participating or receiving a prize in the Hackathon (including, but not limited to, Brazil, Quebec, Russia, Crimea, Cuba, Iran, and North Korea and any other country which is comprehensively sanctioned by the U.S. Treasury’s Office of Foreign Assets Control)",
+          "source_url": "https://cognizant-agenticweb.devpost.com/rules",
+          "verbatim": true
+        },
+        {
+          "claim": "team",
+          "quote": "Can I work in a team? Yes.",
+          "source_url": "https://cognizant-agenticweb.devpost.com/resources",
+          "verbatim": true
+        },
+        {
+          "claim": "deadline",
+          "quote": "Submit your project on Devpost before January 11, 2027 at 16:00 UTC.",
+          "source_url": "https://cognizant-agenticweb.devpost.com/",
+          "verbatim": true
+        }
+      ],
+      "submission": [
+        "공개 사이트 URL (로그인 없이 열림)",
+        "에이전트 네트워크를 설명하는 공개 .json + 런타임 + 인터페이스",
+        "텍스트 설명",
+        "2분 미만 데모 영상 (브라우저 동작 + 본인 육성, YouTube 공개)",
+        "스크린샷 1장 이상",
+        "Otari 사용 시 계정 이메일 + 개선 의견"
+      ],
+      "lead_days": [
+        {
+          "days": 21,
+          "task": "핵심 기능 동작 확인"
+        },
+        {
+          "days": 14,
+          "task": "peer 연결·BYOK 실호출 검증"
+        },
+        {
+          "days": 7,
+          "task": "데모 영상 2분 촬영"
+        },
+        {
+          "days": 3,
+          "task": "제출물 점검 (URL·영상·스크린샷)"
+        },
+        {
+          "days": 1,
+          "task": "Devpost 제출 완료"
+        }
+      ],
+      "source_url": "https://cognizant-agenticweb.devpost.com/",
+      "checked_at": "2026-12-15"
+    },
+    {
+      "id": "cloud9-stl-2026",
+      "title": "Cloud9 x JetBrains: Sky's The Limit 2026",
+      "organizer": "Cloud9 Esports (Devpost), 협찬 JetBrains·GRID",
+      "mode": "online",
+      "deadline": "2027-01-13T04:00:00+09:00",
+      "deadline_note": "2027-01-12 11:00 PT = 2027-01-13(수) 04:00 KST",
+      "prize": "현금 $25,000 (부문별 1위 $6,000, 보너스 $1,000)",
+      "prize_note": "Cat1/Cat2/Cat3 각 1위 $6,000·2위 $2,000 + Best AI Workflow Story $1,000",
+      "url": "https://cloud9.devpost.com/",
+      "confidence": "verified",
+      "team": "solo_or_team",
+      "eligibility": {
+        "min_age": 19,
+        "residence_allow": [
+          "*"
+        ],
+        "residence_deny": [
+          "Brazil",
+          "Quebec",
+          "Russia",
+          "Crimea",
+          "Cuba",
+          "Iran",
+          "North Korea"
+        ],
+        "accounts": [
+          "devpost",
+          "jetbrains"
+        ],
+        "notes": [
+          "JetBrains 도구 1개 이상 사용 필수",
+          "공개 저장소 루트에 오픈소스 라이선스 파일 필요"
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "min_age",
+          "quote": "Individuals who are at least the age of majority where they reside as of the time of entry (“Eligible Individuals”);",
+          "source_url": "https://cloud9.devpost.com/rules",
+          "verbatim": true
+        },
+        {
+          "claim": "residence",
+          "quote": "Individuals who are residents of, or Organizations domiciled in, a country, state, province or territory where the laws of the United States or local law prohibits participating or receiving a prize in the Hackathon (including, but not limited to, Brazil, Quebec, Russia, Crimea, Cuba, Iran, and North Korea and any other country which is comprehensively sanctioned by the U.S. Treasury’s Office of Foreign Assets Control)",
+          "source_url": "https://cloud9.devpost.com/rules",
+          "verbatim": true
+        },
+        {
+          "claim": "team",
+          "quote": "Teams of Eligible Individuals (“Teams”);",
+          "source_url": "https://cloud9.devpost.com/rules",
+          "verbatim": true
+        },
+        {
+          "claim": "deadline",
+          "quote": "Registration and Submission Period: November 17, 2026 (11:00 am Pacific Time) – January 12, 2027 (11:00 am Pacific Time)",
+          "source_url": "https://cloud9.devpost.com/rules",
+          "verbatim": true
+        }
+      ],
+      "submission": [
+        "공개 저장소 + 루트에 오픈소스 라이선스 파일",
+        "동작하는 앱 (웹이면 URL)",
+        "텍스트 설명 (JetBrains 도구별 역할)",
+        "방법론 문서",
+        "3분 이내 영상 (YouTube 공개)",
+        "부문 1개 선택 (Cat1 VAL/GC · Cat2 LoL · Cat3 미니게임)"
+      ],
+      "lead_days": [
+        {
+          "days": 21,
+          "task": "부문 선택과 데이터 구조 확정"
+        },
+        {
+          "days": 14,
+          "task": "JetBrains IDE에서 개발·커밋"
+        },
+        {
+          "days": 7,
+          "task": "3분 영상 촬영"
+        },
+        {
+          "days": 2,
+          "task": "저장소 LICENSE·README 점검"
+        }
+      ],
+      "source_url": "https://cloud9.devpost.com/rules",
+      "checked_at": "2026-12-15"
+    },
+    {
+      "id": "twilio-voice-ai",
+      "title": "Twilio Voice AI Hackathon",
+      "organizer": "Twilio (Devpost)",
+      "mode": "online",
+      "deadline": "2027-01-26T10:00:00+09:00",
+      "deadline_note": "2027-01-25 17:00 PT = 2027-01-26(화) 10:00 KST",
+      "prize": "현금 $30,000 (트랙1·2 각 1위 $7,500·2위 $3,000, HM 6팀 각 $1,500)",
+      "prize_note": "제출물에 심사위원이 걸 수 있는 전화번호 또는 발신 트리거 필요",
+      "url": "https://twilio.devpost.com/",
+      "confidence": "verified",
+      "team": "solo_or_team",
+      "eligibility": {
+        "min_age": 19,
+        "residence_allow": [
+          "*"
+        ],
+        "residence_deny": [
+          "Brazil",
+          "Quebec",
+          "Russia",
+          "Crimea",
+          "Cuba",
+          "Iran",
+          "North Korea"
+        ],
+        "accounts": [
+          "devpost",
+          "twilio"
+        ],
+        "notes": [
+          "공개 저장소 루트에 오픈소스 라이선스 파일 필요",
+          "무료 호스팅 배포 필요"
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "min_age",
+          "quote": "Individuals who are at least the age of majority where they reside as of the time of entry (“Eligible Individuals”);",
+          "source_url": "https://twilio.devpost.com/rules",
+          "verbatim": true
+        },
+        {
+          "claim": "residence",
+          "quote": "Individuals who are residents of, or Organizations domiciled in, a country, state, province or territory where the laws of the United States or local law prohibits participating or receiving a prize in the Hackathon (including, but not limited to, Brazil, province of Quebec, Russia, Crimea, Cuba, Iran, and North Korea and any other country which is comprehensively sanctioned by the U.S. Treasury’s Office of Foreign Assets Control)",
+          "source_url": "https://twilio.devpost.com/rules",
+          "verbatim": true
+        },
+        {
+          "claim": "team",
+          "quote": "Teams of Eligible Individuals (“Teams”);",
+          "source_url": "https://twilio.devpost.com/rules",
+          "verbatim": true
+        },
+        {
+          "claim": "deadline",
+          "quote": "Registration Period and Submission Period: December 1, 2026 (9:00 am Pacific Time) – January 25, 2027 (5:00 pm Pacific Time)",
+          "source_url": "https://twilio.devpost.com/rules",
+          "verbatim": true
+        }
+      ],
+      "submission": [
+        "동작하는 음성 에이전트",
+        "텍스트 설명 (무엇을·누구를 위해·Twilio를 어떻게)",
+        "공개 저장소 + 루트에 오픈소스 라이선스",
+        "3분 미만 영상 (첫 10~15초에 실제 통화)",
+        "심사위원이 걸 수 있는 전화번호 또는 발신 트리거 링크",
+        "(선택) 아키텍처 문서"
+      ],
+      "lead_days": [
+        {
+          "days": 21,
+          "task": "Twilio 번호·웹훅 연결"
+        },
+        {
+          "days": 14,
+          "task": "지연·인터럽트 튜닝"
+        },
+        {
+          "days": 7,
+          "task": "3분 영상 (실통화 15초 선두)"
+        },
+        {
+          "days": 2,
+          "task": "심사위원용 번호 동작 확인"
+        }
+      ],
+      "source_url": "https://twilio.devpost.com/rules",
+      "checked_at": "2026-12-15"
+    },
+    {
+      "id": "scene-bl-romance-2026",
+      "title": "BL·로맨스판타지 숏드라마 공모전 (SCENE)",
+      "organizer": "SCENE",
+      "mode": "online",
+      "deadline": "2027-01-31T23:59:00+09:00",
+      "deadline_note": "접수 2026-12-01 ~ 2027-01-31(일) 23:59 KST · 발표 2027년 2월 중순",
+      "prize": "대상 50만 원 · 최우수상 30만 원 · 우수상 10만 원",
+      "prize_note": "일반 공모전과 별도 접수. 두 공모전 요건을 모두 채우면 각각 신청 가능",
+      "url": "https://scenedramas.com/competition",
+      "confidence": "verified",
+      "team": "solo_or_team",
+      "eligibility": {
+        "min_age": null,
+        "residence_allow": [
+          "KR"
+        ],
+        "residence_deny": [],
+        "accounts": [
+          "scene"
+        ],
+        "notes": [
+          "장르 공모전 — BL·로맨스판타지 숏드라마",
+          "5화 이상, 회당 본편 1분 20초 이상"
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "deadline",
+          "quote": "2026.12.01 — 2027.01.31",
+          "source_url": "https://scenedramas.com/competition",
+          "verbatim": true
+        },
+        {
+          "claim": "prize",
+          "quote": "최우수상 30만 원 · 우수상 10만 원",
+          "source_url": "https://scenedramas.com/competition",
+          "verbatim": true
+        },
+        {
+          "claim": "format",
+          "quote": "5화 이상 · 회당 본편 1분 20초 이상",
+          "source_url": "https://scenedramas.com/competition",
+          "verbatim": true
+        },
+        {
+          "claim": "separate",
+          "quote": "각 공모전의 참가 요건을 확인해 주세요.",
+          "source_url": "https://scenedramas.com/competition",
+          "verbatim": true
+        }
+      ],
+      "submission": [
+        "회원가입 후 작품 등록",
+        "1화부터 5화 이상 본편 업로드",
+        "장르 공모전 신청"
+      ],
+      "lead_days": [
+        {
+          "days": 14,
+          "task": "5화 구성·촬영·편집"
+        },
+        {
+          "days": 5,
+          "task": "작품 등록·업로드"
+        },
+        {
+          "days": 1,
+          "task": "공모전 접수 완료"
+        }
+      ],
+      "source_url": "https://scenedramas.com/competition",
+      "checked_at": "2026-12-15"
+    },
+    {
+      "id": "speeddemon-ii",
+      "title": "Speed Demon II: Golden Gate Grand Prix",
+      "organizer": "Hackathon Raptors CIC (영국)",
+      "mode": "online",
+      "deadline": "2027-02-02T00:00:00+09:00",
+      "deadline_note": "킥오프 2027-01-30(토) 00:00 KST · 체커드플래그 2027-02-02(화) 00:00 KST",
+      "prize": "현금 총 $2,000 (1위 $700) · 페이지의 $144,158은 파트너 크레딧 평가액",
+      "prize_note": "1위 $700 / 2위 $300 / 3위 $150 + 최단랩·섹터·언더독 등 $50~$100 상 다수",
+      "url": "https://speeddemon.dev/2027/",
+      "confidence": "verified",
+      "team": "team_1to4",
+      "eligibility": {
+        "min_age": null,
+        "residence_allow": [
+          "*"
+        ],
+        "residence_deny": [],
+        "accounts": [
+          "github",
+          "speeddemon"
+        ],
+        "notes": [
+          "GitHub 공개 저장소 1개에 Speed Demon 앱 설치(읽기 전용)",
+          "JIT·네이티브 컴파일 금지"
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "team",
+          "quote": "One to four people per team. Each team races one car under one name.",
+          "source_url": "https://speeddemon.dev/2027/",
+          "verbatim": true
+        },
+        {
+          "claim": "deadline",
+          "quote": "Kickoff 29 Jan 15:00 UTC · Freeze 1 Feb 2027",
+          "source_url": "https://speeddemon.dev/2027/",
+          "verbatim": true
+        },
+        {
+          "claim": "residence",
+          "quote": "Read-only access; nothing is written back.",
+          "source_url": "https://speeddemon.dev/2027/",
+          "verbatim": true
+        }
+      ],
+      "submission": [
+        "GitHub 공개 저장소 1개 + Speed Demon 앱 설치",
+        ".speed-demon.yaml (에이전트 이름·윈드실드 문구)",
+        "트랙별 언어 선택 (4개 다르면 +10%)",
+        "그린플래그 전 유효 push 1회"
+      ],
+      "lead_days": [
+        {
+          "days": 10,
+          "task": "4개 트랙 로컬 하네스 준비"
+        },
+        {
+          "days": 5,
+          "task": "언어별 기준 구현·출력 해시 검증"
+        },
+        {
+          "days": 2,
+          "task": "push 자동화(check.sh) 점검"
+        }
+      ],
+      "source_url": "https://speeddemon.dev/2027/",
+      "checked_at": "2026-12-15"
+    }
+  ]
+}

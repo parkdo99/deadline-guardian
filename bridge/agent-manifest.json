@@ -1,0 +1,10 @@
+{
+  "networks": [
+    {
+      "name": "deadline_keeper"
+    }
+  ],
+  "actions": {
+    "version": 1
+  }
+}

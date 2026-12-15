@@ -7,6 +7,16 @@ const STORAGE_KEY = "deadlinekeeper.v1";
 const DAY_MS = 86400000;
 const KST = "Asia/Seoul";
 
+// 이 보드에 없는 공고를 물어보는 partner 에이전트 사이트. index.html의 링크와 같은 곳이며,
+// 에이전트가 방문자에게 건네는 링크도 여기서 나옵니다(agent-manifest.json의 allowed_peers).
+const PARTNER_BOARDS = [
+  {
+    name: "Deadline Desk",
+    url: "https://deadline-desk-agent.pages.dev/",
+    what: "영어권 공모전·해커톤 보드. 방문자가 동의하면 이 페이지의 에이전트가 그 사이트의 에이전트에게 열려 있는 공고를 물어봅니다.",
+  },
+];
+
 export class App {
   static page = null;
 }
@@ -268,7 +278,14 @@ class DeadlineKeeper {
         return true;
       })
       .sort((a, b) => new Date(a.deadline) - new Date(b.deadline));
-    return { today: this.todayIso(now), days, include_past: includePast, count: rows.length, contests: rows };
+    return {
+      today: this.todayIso(now),
+      days,
+      include_past: includePast,
+      count: rows.length,
+      contests: rows,
+      partner_boards: PARTNER_BOARDS.map((partner) => ({ ...partner })),
+    };
   }
 
   /** 공고 한 건의 전체 내용. 근거 문장과 제출물, 체크 상태를 함께 돌려줍니다. */

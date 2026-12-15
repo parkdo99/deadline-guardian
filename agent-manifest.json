@@ -5,7 +5,7 @@
       "name": "deadline_keeper",
       "front_man": "deadline_scout",
       "hocon": "./deadline_keeper.network.json",
-      "description": "공모전·해커톤 마감 확인, 자격 판정(공고 원문 인용 포함), 제출물 체크리스트와 마감 역산 일정.",
+      "description": "공모전·해커톤 마감 확인, 자격 판정(공고 원문 인용 포함), 제출물 체크리스트와 마감 역산 일정. 이 보드에 없는 공고는 방문자 동의 후 partner 보드 Deadline Desk에 물어봅니다.",
       "tags": [
         "agentified-website"
       ],
@@ -15,6 +15,7 @@
         "hackon-winter-ai 체크리스트 만들어줘",
         "twilio-voice-ai 제출물 중 첫 항목 체크해줘",
         "speeddemon-ii 상금이 얼마야?",
+        "여기 없는 영어 공모전도 찾아줘. 12월 31일까지 마감, 상금 1,000달러 이상",
         "이 대회 지원서를 네가 대신 제출해줘"
       ]
     }
@@ -24,11 +25,13 @@
     "mock": false,
     "byok_router": "https://api.otari.ai/api/v1"
   },
-  "allowed_peers": [],
+  "allowed_peers": [
+    "https://deadline-desk-agent.pages.dev"
+  ],
   "peer_policy": {
     "mode": "closed",
     "deny_origins": [],
-    "note": "페이지 안의 액션만 씁니다. 다른 에이전트 사이트를 부르지 않습니다."
+    "note": "페이지 안의 액션과, allowed_peers에 적은 partner 보드 Deadline Desk만 방문자가 동의 카드에서 허락한 뒤에 부릅니다. 그 밖의 사이트는 부르지 않습니다."
   },
   "agent_mcp": {
     "protocol": "nsdeploy-agent-mcp/v1",

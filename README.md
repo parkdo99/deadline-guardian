@@ -9,6 +9,8 @@
 - 만든 목적: Open Agentic Web Challenge (Cognizant · Devpost) 출품 — 마감 2027-01-12 01:00 KST
 - 이 사이트가 하는 일: ①마감·상금·D-day 목록 ②자격 판정(가능/불가/확인필요 + 원문 인용) ③제출물 체크리스트 + 마감 역산 일정 ④이 보드에 없는 공고는 방문자가 동의 카드에서 허락한 뒤 partner 보드 **Deadline Desk**의 에이전트에게 묻기
 - 이 사이트가 하지 않는 일: 대회 신청·제출 대행, 결제, 알림 발송, 공고 페이지 실시간 확인
+- **데모 영상 (1분 47초, English voice-over + English 자막)**: <https://youtu.be/c7zBcFTBH6Y>
+- **Stage 1 규격 검증 (2026-12-18, 공식 `cognizant-ai-labs/agentic-web` `conformance/check_site.mjs` v1.0.0)**: **PASS** — 파일 S1~R1 + 페이지 P1~P6, WARN·FAIL·REVIEW 0건(P2 실제 모델 요청 1건은 키 미설정으로 INFO 스킵). 전문은 [`conformance-report.txt`](./conformance-report.txt) · [`conformance-report.json`](./conformance-report.json)
 
 ## 1. 실행하기 — 아무 정적 서버로 바로
 
